@@ -19,7 +19,8 @@
 <p align="center">
   <a href="https://github.com/stablyai/orca"><img alt="stablyai/orca" src="https://img.shields.io/badge/stablyai%2Forca-0F766E?style=flat-square&logo=github&logoColor=white"/></a>&nbsp;
   <a href="https://github.com/jujoycode/hydra"><img alt="jujoycode/hydra" src="https://img.shields.io/badge/jujoycode%2Fhydra-0F766E?style=flat-square&logo=github&logoColor=white"/></a>&nbsp;
-  <a href="https://github.com/jakeparkcolde/agentdeck"><img alt="jakeparkcolde/agentdeck" src="https://img.shields.io/badge/jakeparkcolde%2Fagentdeck-0F766E?style=flat-square&logo=github&logoColor=white"/></a>
+  <a href="https://github.com/jakeparkcolde/agentdeck"><img alt="jakeparkcolde/agentdeck" src="https://img.shields.io/badge/jakeparkcolde%2Fagentdeck-0F766E?style=flat-square&logo=github&logoColor=white"/></a>&nbsp;
+  <a href="https://github.com/getpaseo/paseo"><img alt="getpaseo/paseo" src="https://img.shields.io/badge/getpaseo%2Fpaseo-0F766E?style=flat-square&logo=github&logoColor=white"/></a>
 </p>
 
 <hr/>
